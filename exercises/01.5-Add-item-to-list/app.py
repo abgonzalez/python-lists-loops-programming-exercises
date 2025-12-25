@@ -3,3 +3,6 @@
 my_list = [4, 5, 734, 43, 45]
 
 # The magic goes below
+import random
+for i in range(10):
+    my_list.append(random.randint(1,10))
