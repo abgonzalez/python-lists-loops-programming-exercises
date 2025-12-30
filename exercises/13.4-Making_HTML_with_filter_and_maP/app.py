@@ -9,4 +9,12 @@ all_colors = [
 ]
 
 # Your code here
+#['<li>Red</li>', '<li>Orange</li>', '<li>Pink</li>', '<li>Violet</li>']
+def filter_colors(color):
+	return True if color['sexy'] else False
+
+def generate_li(color):
+	return f"<li>{color['label']}</li>"
+
+print(list(map(generate_li, filter(filter_colors, all_colors))))
 

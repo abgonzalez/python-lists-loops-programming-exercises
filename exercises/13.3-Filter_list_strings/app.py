@@ -2,7 +2,7 @@ names = ['Liam','Emma','Noah','Olivia','William','Ava','James','Isabella','Logan
 
 # Your code here
 def name_with_string(name):
-    return True if name.lower().find('am') != 0 else False
+    return True if name.lower().find('am') != -1 else False
 
 new_list=list(filter(name_with_string, names))
 print(new_list)
