@@ -11,4 +11,10 @@ tasks = [
 
 
 # Your code here
+def done_task(task):
+    return True if task['done'] else False
+
+done_tasks=list(filter(done_task, tasks))
+print(done_tasks)
+
 
